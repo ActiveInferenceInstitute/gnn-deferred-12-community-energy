@@ -15,18 +15,41 @@ def sha(path: Path) -> str:
 
 
 class PublicationTests(unittest.TestCase):
-    def test_metadata_and_no_doi_claim(self):
+    def test_metadata_and_release_doi(self):
         pub = json.loads((ROOT / "publication.json").read_text(encoding="utf-8"))
-        self.assertEqual(pub["release_status"], "unreleased")
-        self.assertNotIn("doi", pub)
-        self.assertEqual((ROOT / "README.md").read_text(encoding="utf-8").splitlines()[0], "# " + pub["title"])
-        self.assertIn(pub["title"], (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertIn(pub["version"], (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+        self.assertEqual(pub["release_status"], "published")
+        self.assertEqual(pub["version"], "2026.12.23")
+        self.assertRegex(pub["doi"], r"^10\.5281/zenodo\.\d+$")
+        self.assertRegex(pub["concept_doi"], r"^10\.5281/zenodo\.\d+$")
+        self.assertNotEqual(pub["doi"], pub["concept_doi"])
+        self.assertEqual(pub["conceptrecid"], str(pub["concept_doi"]).split(".")[-1])
+        self.assertEqual(pub["zenodo_record_id"], str(pub["doi"]).split(".")[-1])
+        self.assertEqual(pub["release_tag"], "v2026.12.23")
+        self.assertEqual(pub["publication_date"], "2026-12-23")
+        self.assertEqual(
+            pub["github_release"],
+            f"https://github.com/ActiveInferenceInstitute/{ROOT.name}/releases/tag/v2026.12.23",
+        )
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(readme.splitlines()[0], "# " + pub["title"])
+        self.assertIn(pub["doi"], readme)
+        self.assertIn(pub["concept_doi"], readme)
+        self.assertNotIn("no DOI assigned", readme)
+        cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+        for key in ("title", "version", "doi"):
+            self.assertIn(pub[key], cff)
+        self.assertIn(pub["concept_doi"], cff)
+        self.assertNotIn("no DOI assigned", cff)
         cfg_text = (ROOT / "docs/manuscript/config.yaml").read_text(encoding="utf-8")
         self.assertIn(pub["title"], cfg_text)
         self.assertIn(pub["alt"], cfg_text)
-        self.assertIn("release_status: unreleased", cfg_text)
-        self.assertNotIn("doi:", cfg_text)
+        self.assertIn("release_status: published", cfg_text)
+        self.assertIn("doi: " + pub["doi"], cfg_text)
+        self.assertNotIn("release_status: unreleased", cfg_text)
+        repro = (ROOT / "docs/manuscript/05_reproducibility.md").read_text(encoding="utf-8")
+        self.assertIn(pub["doi"], repro)
+        self.assertNotIn("unreleased research preprint", repro)
+        self.assertTrue((ROOT / "docs/release.md").is_file())
 
     def test_component_bindings(self):
         pub = json.loads((ROOT / "publication.json").read_text(encoding="utf-8"))
@@ -58,8 +81,10 @@ class PublicationTests(unittest.TestCase):
 
     def test_offline_receipt_matches_pdf(self):
         receipt = json.loads((ROOT / "paper/receipt.json").read_text(encoding="utf-8"))
-        self.assertEqual(receipt["release_status"], "unreleased")
-        self.assertEqual(receipt["manuscript_doi"], "")
+        pub = json.loads((ROOT / "publication.json").read_text(encoding="utf-8"))
+        self.assertEqual(receipt["release_status"], "published")
+        self.assertEqual(receipt["manuscript_doi"], pub["doi"])
+        self.assertEqual(receipt["doi_status"], pub["doi"])
         self.assertGreater(receipt["pages"], 0)
         self.assertEqual(receipt["figures"], 5)
         pdf = ROOT / "paper" / (ROOT.name + ".pdf")

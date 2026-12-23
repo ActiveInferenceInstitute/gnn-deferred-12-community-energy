@@ -1,21 +1,38 @@
 cff-version: 1.2.0
-title: "Community energy and flexible demand: when do cooperating buildings create a new peak?"
-message: "Preprint manuscript; unreleased, no DOI assigned."
-type: preprint
+message: "Cite the DOI below for the preprint. Cite the exact software version for computational reuse."
+title: "gnn-domain-community-energy — Community energy and flexible demand: when do cooperating buildings create a new peak?"
+type: software
 authors:
-  - family-names: Friedman
-    given-names: Daniel Ari
-    affiliation: Active Inference Institute
-    orcid: https://orcid.org/0000-0001-6232-9096
-version: "2026.12.23"
+  - name: Active Inference Institute
 license: Apache-2.0
-repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy
+version: "2026.12.23"
 abstract: >-
-  A deterministic paired-building stress test on pinned CityLearn data comparing local, rule-based and
-  model-predictive control under shared forecast error and message delay.
+  A deterministic paired-building stress test on pinned CityLearn data comparing local, rule-based
+  and model-predictive control under shared forecast error and message delay.
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy
+date-released: "2026-12-23"
 keywords:
-  - community energy
-  - demand response
-  - model predictive control
-  - active inference
-  - reproducibility
+  - "community energy"
+  - "demand response"
+  - "model predictive control"
+  - "active inference"
+  - "reproducibility"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25579647
+    description: "Version DOI for v2026.12.23"
+  - type: doi
+    value: 10.5281/zenodo.25579646
+    description: "Concept DOI for the preprint series"
+preferred-citation:
+  type: unpublished
+  title: "Community energy and flexible demand: when do cooperating buildings create a new peak?"
+  authors:
+    - family-names: Friedman
+      given-names: Daniel Ari
+      affiliation: Active Inference Institute
+      orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25579647
+  year: 2026
+  version: "2026.12.23"
+  url: https://doi.org/10.5281/zenodo.25579647
