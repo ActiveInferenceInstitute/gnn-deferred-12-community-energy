@@ -52,6 +52,8 @@ Python rather than the notation graph.
 
 ## Design at a glance
 
+The study design is summarized in [@fig:design].
+
 | Element | Choice |
 |---|---|
 | Data | CityLearn `v3.8.4`, `citylearn_challenge_2021`; two buildings, five pinned raw files |
