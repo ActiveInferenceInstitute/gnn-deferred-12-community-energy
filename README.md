@@ -34,8 +34,8 @@ PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template che
 
 `sh run.sh check` runs the 28 pilot tests plus publication checks. `sh run.sh verify` replays all
 six evidence files byte-for-byte. `sh run.sh evidence` verifies committed evidence and data-source
-hashes without rewriting evidence. The tracked artifacts are `paper/gnn-deferred-12-community-energy.pdf`,
-`paper/gnn-deferred-12-community-energy.html` and `paper/receipt.json`.
+hashes without rewriting evidence. The tracked artifacts are `paper/gnn-domain-community-energy.pdf`,
+`paper/gnn-domain-community-energy.html` and `paper/receipt.json`.
 
 ## Files
 

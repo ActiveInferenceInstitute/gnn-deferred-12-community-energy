@@ -73,7 +73,7 @@
     "year_blocks_distinct": true
   },
   "id": "12",
-  "name": "gnn-deferred-12-community-energy",
+  "name": "gnn-domain-community-energy",
   "promotion_gate": {
     "broader_empirical_or_district_claims": "deferred",
     "local_comfort_constraint_enforced": true,

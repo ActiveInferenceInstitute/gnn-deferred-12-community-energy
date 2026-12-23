@@ -1,5 +1,5 @@
 [project]
-name = "gnn-deferred-12-community-energy"
+name = "gnn-domain-community-energy"
 description = "Community energy and flexible demand: paired-building stress test of coordination under shared forecast error and delay"
 version = "2026.12.23"
 requires-python = ">=3.14"

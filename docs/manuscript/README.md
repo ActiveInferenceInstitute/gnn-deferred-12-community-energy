@@ -1,6 +1,6 @@
 # Rendering the manuscript
 
-[Read the paper](../../paper/gnn-deferred-12-community-energy.pdf) · [Project](../../README.md)
+[Read the paper](../../paper/gnn-domain-community-energy.pdf) · [Project](../../README.md)
 
 **Community energy and flexible demand: when do cooperating buildings create a new peak?**
 
@@ -29,5 +29,5 @@ sh run.sh paper
 
 The wrapper verifies the tree, registers the project, checks committed evidence, regenerates
 figures and data bindings, renders PDF and HTML, validates outputs and writes the portable offline
-edition. Inspect `output/pdf/gnn-deferred-12-community-energy_combined.pdf`, `output/offline.html` and
+edition. Inspect `output/pdf/gnn-domain-community-energy_combined.pdf`, `output/offline.html` and
 `output/reports/`.
