@@ -116,10 +116,10 @@ def main() -> None:
     code_files["run.sh"] = sha(ROOT / "run.sh")
 
     verification = {
-        "schema": "gnn-deferred-study-verification/v1",
+        "schema": "gnn-research-study-verification/v1",
         "name": ROOT.name,
         "id": "12",
-        "deferred_rank": 12,
+        "research_rank": 12,
         "stage": "exploratory-local-pilot",
         "verified_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "python": "3.13.18",
@@ -179,9 +179,9 @@ def main() -> None:
             "local_comfort_constraint_enforced": True,
             "local_year_disjoint_split_replayed": True,
             "local_synthetic_gate_satisfied": True,
-            "broader_empirical_or_district_claims": "deferred",
-            "original_deferred_entry_modified": False,
-            "study30_gate_status": "Study 12 local component gate satisfied; Study 30 remains deferred/unstarted",
+            "broader_empirical_or_district_claims": "out_of_scope",
+            "original_program_entry_modified": False,
+            "study30_gate_status": "Study 12 local component gate satisfied; Study 30 Remains out of scope/unstarted",
         },
         "release": {
             "state": "local exploratory candidate, unreleased",

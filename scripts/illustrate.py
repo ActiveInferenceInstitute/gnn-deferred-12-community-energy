@@ -99,7 +99,7 @@ def cover(ev):
         f"GATE\n108 runs\nresidual {a['gate_checks']['max_energy_balance_error']:.1e}", fs=9.2)
     box(ax, 0.52, 0.10, 0.48, 0.38,
         "SCOPE\n4 deterministic weather years\nsynthetic curtailment comfort", fs=9.2)
-    fig.text(0.04, 0.025, "Deferred Study 12 - synthetic paired control on pinned CityLearn v3.8.4 data; no district or deployment claim.",
+    fig.text(0.04, 0.025, "GNN Research Study 12 - synthetic paired control on pinned CityLearn v3.8.4 data; no district or deployment claim.",
              fontsize=8.5, color=GREY)
     fig.savefig(FIG / "cover.png", dpi=150, facecolor="white")
     plt.close(fig)

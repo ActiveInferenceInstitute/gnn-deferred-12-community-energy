@@ -1,17 +1,17 @@
 {
   "code_files_sha256": {
-    "energy_study/__init__.py": "cdd8ea9eee2a9d81413a593c5c815b60368a7bf2dc1fa00a0f282b4223e875ba",
+    "energy_study/__init__.py": "b2bb86f0c22fa59bb31b1b9903ece9e611fbc7bf2e9e54c7552c92a2547a0082",
     "energy_study/config.py": "25299ad584ac339f3665ee97fad6da3f7f4573267c8396648dec1dfba70b0d73",
     "energy_study/data.py": "977759a222da60e12a17052cc1a094f807cbdad8c3726baada7fe8a82b109ab4",
     "energy_study/model.py": "be4d1cdd03f9821fb469e6ca24c8be629e6ed8554be886381d701f22cd3dbd8d",
     "energy_study/policy.py": "cdfe2b96dc684eeadf84261c44ef609c4db32f0fe07ed39bee09dd15dec352d6",
-    "energy_study/study.py": "2c3c8a84b61e54d6944aa09b50a2bd1602523964dec712dac4589d5356304bf0",
-    "run.sh": "fe62af6b2c6113140dd136f883172130f74b6b0a81ef5811e02486a5e72752d8",
+    "energy_study/study.py": "72b169555518519b31a72564c3fa68d6e0ee341bdf460eeb52c706b2f76f1817",
+    "run.sh": "4625d90f05c83648e5ec93d4a00656bcdc72e013a1663af077e5e394605817d8",
     "tests/test_accounting.py": "6abb24ccfd19679ef616e1949782003695f34916b95375c53922943f776293ac",
     "tests/test_data.py": "90e4e74ec8650cfe6dff4971c8fa9ef0fb48dbd3e4fc38030e5078d116efa1db",
     "tests/test_policy.py": "3ec63a79ba09726e2be91033f31550c56341e598922791da32fc1854e2cd98f8",
     "tests/test_study.py": "3ad397738881dd5a792629f4cd897744ef70ff6bf7992df5761d5c8fe33b3ef2",
-    "tools/make_receipt.py": "d57aa3542c4613de350edb3843fddf9e3636443f66946540a654d4462f5ef9ee"
+    "tools/make_receipt.py": "70d4b6e367d2640a80c277d41390d8295bc6a1525c8491c6a57268d6a880e9cd"
   },
   "data": {
     "commit": "46af9a2979ce4b5216cd19f71d290eb07456c6ef",
@@ -35,28 +35,27 @@
     "tag": "v3.8.4",
     "year_blocks": 4
   },
-  "deferred_rank": 12,
   "evidence": {
     "files_sha256": {
       "analysis.json": "982ec49a50e0e918675232b40beae499d921941c4c3520ad73782a6f44ac2b6d",
       "energy-balance-checks.json": "8800a6f6e64d5a060bb024a051e9f98e8a4561fc8bcdd98179016605916a579d",
-      "protocol.json": "cbaf68fa884d63882009b1aba4870c332a1e158e64d1f7c632a129b5dc1e4098",
-      "report.md": "a66f64bb925977b4f64543a9872460ae8b862e544d892b6bc22f71f5572e6cbc",
+      "protocol.json": "6defe288333c9940146018f83df94c7a1575ecfd6063f854773ab562772717c8",
+      "report.md": "5613ef3af729388c21bc627e9516a5ad56867a22b9953e3f69c17b52f9b1745b",
       "sample-traces.json": "c33be434adb8d5f1e45d4024f6ac60ff3d5fb5dc8cbe12a30b11b89e9a39d4e2",
       "world-results.json": "f8f056bf263b514252b5ba0592d3108f9dd3dde9230de9c62c97281bfecf2b05"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "41b1a8a34efe304de7264ed583ac59d123c462efbe6c55ddb2d859a7e16cc3e9",
+    "manifest_sha256": "0f91f4101674310b788861550f0eac55f99477fb1cfe592b9311121fc205e47e",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 6,
       "log": "verification/replay.log",
-      "log_sha256": "5453f9c34d7290d30ccce2be945f5d444e53869d69a535fa8dcd742e14daf0f0",
+      "log_sha256": "fe87b4e781a2fd85382d8802fa93e6506e62f16552d05097815933fad46b1678",
       "ok": true,
       "replayed_files": 6
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "3d30a54b2fab735bd280ab898ace4f0aba843ad23ef2b2063f6656ced5d8ed6e"
+    "study_run_log_sha256": "f5dbd70a8a2fcd68e7d161d770f3b9bf0e8e82bd3b5caa12ded659dff7de80bc"
   },
   "gate_checks": {
     "all_runs_energy_balance_ok": true,
@@ -75,13 +74,13 @@
   "id": "12",
   "name": "gnn-domain-community-energy",
   "promotion_gate": {
-    "broader_empirical_or_district_claims": "deferred",
+    "broader_empirical_or_district_claims": "out of scope",
     "local_comfort_constraint_enforced": true,
     "local_energy_balance_closes": true,
     "local_synthetic_gate_satisfied": true,
     "local_year_disjoint_split_replayed": true,
-    "original_deferred_entry_modified": false,
-    "study30_gate_status": "Study 12 local component gate satisfied; Study 30 remains deferred/unstarted"
+    "original_program_entry_modified": false,
+    "study30_gate_status": "Study 12 local component gate satisfied; Study 30 Remains out of scope/unstarted"
   },
   "python": "3.13.18",
   "release": {
@@ -91,6 +90,7 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
+  "research_rank": 12,
   "results": {
     "error0.0-delay00": {
       "delay_hours": 0,
@@ -1650,7 +1650,7 @@
       "role": "stress"
     }
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "test_runs": {
     "Python 3.13.18": {
@@ -1666,8 +1666,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "383afe3bfd4ab73600cb47b7485db6468e0559d0c5ab968851f775e07eff19ec",
-    "verification/replay.log": "5453f9c34d7290d30ccce2be945f5d444e53869d69a535fa8dcd742e14daf0f0",
-    "verification/study.log": "3d30a54b2fab735bd280ab898ace4f0aba843ad23ef2b2063f6656ced5d8ed6e",
+    "verification/replay.log": "fe87b4e781a2fd85382d8802fa93e6506e62f16552d05097815933fad46b1678",
+    "verification/study.log": "f5dbd70a8a2fcd68e7d161d770f3b9bf0e8e82bd3b5caa12ded659dff7de80bc",
     "verification/test-index.csv": "ad248d74967330bffe9281e23cc22375ff968a184184da539e058d3192b3f1fb"
   },
   "verified_utc": "2026-12-22T23:56:10+00:00"

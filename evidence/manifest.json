@@ -1,11 +1,11 @@
 {
   "code_files": {
-    "__init__.py": "cdd8ea9eee2a9d81413a593c5c815b60368a7bf2dc1fa00a0f282b4223e875ba",
+    "__init__.py": "b2bb86f0c22fa59bb31b1b9903ece9e611fbc7bf2e9e54c7552c92a2547a0082",
     "config.py": "25299ad584ac339f3665ee97fad6da3f7f4573267c8396648dec1dfba70b0d73",
     "data.py": "977759a222da60e12a17052cc1a094f807cbdad8c3726baada7fe8a82b109ab4",
     "model.py": "be4d1cdd03f9821fb469e6ca24c8be629e6ed8554be886381d701f22cd3dbd8d",
     "policy.py": "cdfe2b96dc684eeadf84261c44ef609c4db32f0fe07ed39bee09dd15dec352d6",
-    "study.py": "2c3c8a84b61e54d6944aa09b50a2bd1602523964dec712dac4589d5356304bf0"
+    "study.py": "72b169555518519b31a72564c3fa68d6e0ee341bdf460eeb52c706b2f76f1817"
   },
   "created_by": "energy_study.study",
   "data_source_manifest_sha256": "fd9d51ae7575d0c3f575891072e7e81cd6551bb817f23ca9687d3f1d0ae86d42",
@@ -19,12 +19,12 @@
       "sha256": "8800a6f6e64d5a060bb024a051e9f98e8a4561fc8bcdd98179016605916a579d"
     },
     "protocol.json": {
-      "bytes": 6483,
-      "sha256": "cbaf68fa884d63882009b1aba4870c332a1e158e64d1f7c632a129b5dc1e4098"
+      "bytes": 6487,
+      "sha256": "6defe288333c9940146018f83df94c7a1575ecfd6063f854773ab562772717c8"
     },
     "report.md": {
-      "bytes": 3715,
-      "sha256": "a66f64bb925977b4f64543a9872460ae8b862e544d892b6bc22f71f5572e6cbc"
+      "bytes": 3719,
+      "sha256": "5613ef3af729388c21bc627e9516a5ad56867a22b9953e3f69c17b52f9b1745b"
     },
     "sample-traces.json": {
       "bytes": 129043,

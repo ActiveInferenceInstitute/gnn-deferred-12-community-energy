@@ -3,20 +3,20 @@
   "category": "Infrastructure",
   "components": {
     "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "scripts/illustrate.py": "e3140f72640c66ab289383712751f358c43a3118bac8447b53413b883a1fda97",
+    "scripts/illustrate.py": "85288d3ffad35da9c104b41b828a62629ead6a6624f67006a94b9571ebf7c426",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "59204c391572d8eca329b3ab039f4e38e3f15133a5a0e8abb23cf99f96d3612f",
-    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1"
   },
   "concept_doi": "10.5281/zenodo.25579646",
   "conceptrecid": "25579646",
   "doi": "10.5281/zenodo.25579647",
   "doi_status": "10.5281/zenodo.25579647",
-  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.1",
   "heading": "When do cooperating buildings create a new peak?",
   "publication_date": "2026-12-23",
   "release_status": "published",
-  "release_tag": "v2026.12.23",
+  "release_tag": "v2026.12.23.1",
   "studies": [
     "Primary held-out peak and cost",
     "Stress forecast-error and delay reversal"

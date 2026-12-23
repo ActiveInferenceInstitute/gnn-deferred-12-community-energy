@@ -1,13 +1,13 @@
 # Community energy and flexible demand: when do cooperating buildings create a new peak?
 
-[Read the paper](paper/gnn-domain-community-energy.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/v2026.12.23)
+[Read the paper](paper/gnn-domain-community-energy.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/v2026.12.23.1)
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25579647](https://doi.org/10.5281/zenodo.25579647) · [Concept DOI 10.5281/zenodo.25579646](https://doi.org/10.5281/zenodo.25579646) · [Zenodo record 25579647](https://zenodo.org/records/25579647) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-community-energy.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/main)
+**Preprint** · [DOI 10.5281/zenodo.25579647](https://doi.org/10.5281/zenodo.25579647) · [Concept DOI 10.5281/zenodo.25579646](https://doi.org/10.5281/zenodo.25579646) · [Zenodo record 25579647](https://zenodo.org/records/25579647) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.1) · [Offline HTML](paper/gnn-domain-community-energy.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/main)
 
-**Status: published research preprint; DOI [10.5281/zenodo.25579647](https://doi.org/10.5281/zenodo.25579647) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/v2026.12.23).** This repository is a publication-ready
-manuscript for Deferred Study 12 of the Active Inference Institute GNN program. It contains the
+**Status: published research preprint; DOI [10.5281/zenodo.25579647](https://doi.org/10.5281/zenodo.25579647) · Source release [v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/v2026.12.23.1).** This repository is a publication-ready
+manuscript for GNN Research Study 12 of the Active Inference Institute GNN program. It contains the
 verified local pilot code, data, evidence, tests, local receipt, a six-chapter manuscript, data-bound
 figures and tracked PDF, self-contained HTML and offline receipt.
 
@@ -60,5 +60,5 @@ One CityLearn 2021 two-building scenario with fixed synthetic tariff, discrete b
 cooling-service comfort bound (at least 95% of baseline cooling thermal demand served hourly). The
 three held-out years are deterministic weather blocks, not a population sample. Forecast error and
 message delay are explicit stress mechanics, not empirical forecasts. Wider district, deployment,
-physical indoor-temperature and empirical smart-meter claims remain deferred. All data are
+physical indoor-temperature and empirical smart-meter claims remain out of scope. All data are
 MIT-licensed and attributed in `data/source.json`; see `docs/review.md` for limitations.

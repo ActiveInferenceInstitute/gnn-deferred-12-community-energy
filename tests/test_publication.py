@@ -24,11 +24,11 @@ class PublicationTests(unittest.TestCase):
         self.assertNotEqual(pub["doi"], pub["concept_doi"])
         self.assertEqual(pub["conceptrecid"], str(pub["concept_doi"]).split(".")[-1])
         self.assertEqual(pub["zenodo_record_id"], str(pub["doi"]).split(".")[-1])
-        self.assertEqual(pub["release_tag"], "v2026.12.23")
+        self.assertEqual(pub["release_tag"], "v2026.12.23.1")
         self.assertEqual(pub["publication_date"], "2026-12-23")
         self.assertEqual(
             pub["github_release"],
-            f"https://github.com/ActiveInferenceInstitute/{ROOT.name}/releases/tag/v2026.12.23",
+            f"https://github.com/ActiveInferenceInstitute/{ROOT.name}/releases/tag/v2026.12.23.1",
         )
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertEqual(readme.splitlines()[0], "# " + pub["title"])
