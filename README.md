@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25580517](https://doi.org/10.5281/zenodo.25580517) · [Concept DOI 10.5281/zenodo.25579646](https://doi.org/10.5281/zenodo.25579646) · [Zenodo record 25580517](https://zenodo.org/records/25580517) · [Source release v2026.12.23.2](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.2) · [Offline HTML](paper/gnn-domain-community-energy.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/main)
+**Preprint** · [DOI 10.5281/zenodo.25580517](https://doi.org/10.5281/zenodo.25580517) · [Concept DOI 10.5281/zenodo.25579646](https://doi.org/10.5281/zenodo.25579646) · [Zenodo record 25580517](https://zenodo.org/records/25580517) · [alphaXiv AI Track discussion](https://www.alphaxiv.org/abs/2612.community-energy-flexible-demand-peaks) · [Source release v2026.12.23.2](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.2) · [Offline HTML](paper/gnn-domain-community-energy.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/main)
 
 **Status: published research preprint; DOI [10.5281/zenodo.25580517](https://doi.org/10.5281/zenodo.25580517) · Source release [v2026.12.23.2](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/tree/v2026.12.23.2).** This repository is a publication-ready
 manuscript for GNN Research Study 12 of the Active Inference Institute GNN program. It contains the
