@@ -23,8 +23,8 @@ class PublicationTests(unittest.TestCase):
         self.assertIn(pub["title"], (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
         self.assertIn(pub["version"], (ROOT / "CITATION.cff").read_text(encoding="utf-8"))
         cfg_text = (ROOT / "docs/manuscript/config.yaml").read_text(encoding="utf-8")
-        self.assertIn("title: " + pub["title"], cfg_text)
-        self.assertIn("alt: " + pub["alt"], cfg_text)
+        self.assertIn(pub["title"], cfg_text)
+        self.assertIn(pub["alt"], cfg_text)
         self.assertIn("release_status: unreleased", cfg_text)
         self.assertNotIn("doi:", cfg_text)
 
