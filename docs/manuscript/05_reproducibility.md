@@ -52,9 +52,9 @@ Software and data provenance follow citation and FAIR-data practice [@smith2016s
 @wilkinson2016fair].
 
 This is a public research preprint: the version DOI is
-[10.5281/zenodo.25579647](https://doi.org/10.5281/zenodo.25579647), the concept DOI is
+[10.5281/zenodo.25580517](https://doi.org/10.5281/zenodo.25580517), the concept DOI is
 [10.5281/zenodo.25579646](https://doi.org/10.5281/zenodo.25579646), the source release is
-[v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.1),
+[v2026.12.23.2](https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.2),
 and no peer review is implied. The historical local pilot receipt in `verification.json` records the
 pilot state before publication preparation; the current repository receipt is regenerated from
 the same committed evidence and code during the manuscript build. All findings remain bounded by

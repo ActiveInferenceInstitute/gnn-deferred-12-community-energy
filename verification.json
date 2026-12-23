@@ -50,12 +50,12 @@
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 6,
       "log": "verification/replay.log",
-      "log_sha256": "fe87b4e781a2fd85382d8802fa93e6506e62f16552d05097815933fad46b1678",
+      "log_sha256": "a13cebe9ff109fca069bb812d7358f6583727937b0dfbba8b97611867e96b9ea",
       "ok": true,
       "replayed_files": 6
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "f5dbd70a8a2fcd68e7d161d770f3b9bf0e8e82bd3b5caa12ded659dff7de80bc"
+    "study_run_log_sha256": "7d7d8aad100f6fa84586c2008d60d48227d1f0bde259d5b2a7226cf4e2159c73"
   },
   "gate_checks": {
     "all_runs_energy_balance_ok": true,
@@ -1666,8 +1666,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "383afe3bfd4ab73600cb47b7485db6468e0559d0c5ab968851f775e07eff19ec",
-    "verification/replay.log": "fe87b4e781a2fd85382d8802fa93e6506e62f16552d05097815933fad46b1678",
-    "verification/study.log": "f5dbd70a8a2fcd68e7d161d770f3b9bf0e8e82bd3b5caa12ded659dff7de80bc",
+    "verification/replay.log": "a13cebe9ff109fca069bb812d7358f6583727937b0dfbba8b97611867e96b9ea",
+    "verification/study.log": "7d7d8aad100f6fa84586c2008d60d48227d1f0bde259d5b2a7226cf4e2159c73",
     "verification/test-index.csv": "ad248d74967330bffe9281e23cc22375ff968a184184da539e058d3192b3f1fb"
   },
   "verified_utc": "2026-12-22T23:56:10+00:00"

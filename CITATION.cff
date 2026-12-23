@@ -19,8 +19,8 @@ keywords:
   - "reproducibility"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25579647
-    description: "Version DOI for v2026.12.23.1"
+    value: 10.5281/zenodo.25580517
+    description: "Version DOI for v2026.12.23.2"
   - type: doi
     value: 10.5281/zenodo.25579646
     description: "Concept DOI for the preprint series"
@@ -32,7 +32,7 @@ preferred-citation:
       given-names: Daniel Ari
       affiliation: Active Inference Institute
       orcid: https://orcid.org/0000-0001-6232-9096
-  doi: 10.5281/zenodo.25579647
+  doi: 10.5281/zenodo.25580517
   year: 2026
   version: "2026.12.23"
-  url: https://doi.org/10.5281/zenodo.25579647
+  url: https://doi.org/10.5281/zenodo.25580517

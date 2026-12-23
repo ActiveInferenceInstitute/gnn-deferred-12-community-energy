@@ -6,23 +6,23 @@
     "scripts/illustrate.py": "85288d3ffad35da9c104b41b828a62629ead6a6624f67006a94b9571ebf7c426",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "59204c391572d8eca329b3ab039f4e38e3f15133a5a0e8abb23cf99f96d3612f",
-    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1"
+    "tests/test_publication.py": "75dbac7f3dd001d1556e7124049404cbf2a81c25751dddca6499d60bbf0b6855"
   },
   "concept_doi": "10.5281/zenodo.25579646",
   "conceptrecid": "25579646",
-  "doi": "10.5281/zenodo.25579647",
-  "doi_status": "10.5281/zenodo.25579647",
-  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.1",
+  "doi": "10.5281/zenodo.25580517",
+  "doi_status": "10.5281/zenodo.25580517",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.2",
   "heading": "When do cooperating buildings create a new peak?",
   "publication_date": "2026-12-23",
   "release_status": "published",
-  "release_tag": "v2026.12.23.1",
+  "release_tag": "v2026.12.23.2",
   "studies": [
     "Primary held-out peak and cost",
     "Stress forecast-error and delay reversal"
   ],
   "title": "Community energy and flexible demand: when do cooperating buildings create a new peak?",
   "version": "2026.12.23",
-  "zenodo_record_id": "25579647",
-  "zenodo_record_url": "https://zenodo.org/records/25579647"
+  "zenodo_record_id": "25580517",
+  "zenodo_record_url": "https://zenodo.org/records/25580517"
 }
