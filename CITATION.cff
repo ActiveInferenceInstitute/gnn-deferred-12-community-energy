@@ -24,6 +24,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25579646
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.community-energy-flexible-demand-peaks
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "Community energy and flexible demand: when do cooperating buildings create a new peak?"

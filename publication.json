@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.community-energy-flexible-demand-peaks",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.community-energy-flexible-demand-peaks"
+  },
   "alt": "Graphical abstract. Two CityLearn buildings share a 120 kW feeder, storage and a common forecast. In the primary held-out weather years, MPC lowers mean annual peak from 193.6 kW (local) and 227.4 kW (rule) to 180.9 kW, and energy cost from 79,116 to 76,878 EUR. In a stress setting with 1.0x forecast error and 6 h delay, MPC peak is 14.0 kW above local, matching the release-boundary question of whether coordination can create a new peak. All 108 runs close energy balance with zero comfort violations and zero clipped actions. Pinned CityLearn v3.8.4 synthetic two-building scenario; no district or deployment claim.",
   "category": "Infrastructure",
   "components": {
