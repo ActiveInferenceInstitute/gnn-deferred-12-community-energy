@@ -24,6 +24,8 @@ def main() -> None:
             "min_cooling_service_fraction": 0.95,
             "max_cooling_curtailment": 0.05,
             "held_out_years": 3,
+            "local_cost_eur_display": 79116,
+            "mpc_cost_eur_display": 76878,
         },
         "evidence_manifest_sha256": sha(EVIDENCE / "manifest.json"),
         "evidence_files_sha256": {name: sha(EVIDENCE / name) for name in FILES},

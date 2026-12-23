@@ -3,8 +3,10 @@
     "buildings": 2,
     "held_out_years": 3,
     "hours_per_year": 8760,
+    "local_cost_eur_display": 79116,
     "max_cooling_curtailment": 0.05,
-    "min_cooling_service_fraction": 0.95
+    "min_cooling_service_fraction": 0.95,
+    "mpc_cost_eur_display": 76878
   },
   "evidence": {
     "analysis.json": {

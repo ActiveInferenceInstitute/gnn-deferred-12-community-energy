@@ -4,7 +4,7 @@
   "components": {
     "scripts/illustrate.py": "e3140f72640c66ab289383712751f358c43a3118bac8447b53413b883a1fda97",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
-    "scripts/register.py": "3718554d38575698059800bb8135980b2cc98fb8b162a356b452b967325f3192",
+    "scripts/register.py": "59204c391572d8eca329b3ab039f4e38e3f15133a5a0e8abb23cf99f96d3612f",
     "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "tests/test_publication.py": "6c52811c55cdb08ccbea664088e5ffd64336abb93ddede008610fbef3d5095ff"
   },

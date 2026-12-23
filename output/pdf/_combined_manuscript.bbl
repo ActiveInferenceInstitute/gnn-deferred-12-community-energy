@@ -1,0 +1,73 @@
+\begin{thebibliography}{9}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Active Inference Institute}(2023)]{ontologyvfive}
+{Active Inference Institute}.
+\newblock Active inference ontology, 2023.
+\newblock Version 5, export at revision 2e87cb36. DOI: 10.5281/zenodo.7972289.
+
+\bibitem[{CityLearn contributors}(2024)]{citylearn}
+{CityLearn contributors}.
+\newblock {CityLearn}: A reinforcement learning environment for building energy
+  management, 2024.
+\newblock URL \url{https://www.citylearn.net/}.
+\newblock Version 3.8.4 documentation and challenge 2021 scenario files.
+
+\bibitem[Friedman(2026{\natexlab{a}})]{fepsoftware}
+Daniel~Ari Friedman.
+\newblock {FEP Formal}: Towards {Lean} 4 formalization of the free energy
+  principle, 2026{\natexlab{a}}.
+\newblock Project DOI: 10.5281/zenodo.23196891. Tested source v2.2.0 at
+  revision a1088835.
+
+\bibitem[Friedman(2026{\natexlab{b}})]{gnnsoftware}
+Daniel~Ari Friedman.
+\newblock Generalized notation notation ({GNN}), 2026{\natexlab{b}}.
+\newblock Project DOI: 10.5281/zenodo.7803313. Tested source at revision
+  4c249ce8.
+
+\bibitem[Morris et~al.(2019)Morris, White, and Crowther]{morris2019simulation}
+Tim~P. Morris, Ian~R. White, and Michael~J. Crowther.
+\newblock Using simulation studies to evaluate statistical methods.
+\newblock \emph{Statistics in Medicine}, 38\penalty0 (11):\penalty0 2074--2102,
+  2019.
+\newblock \doi{10.1002/sim.8086}.
+
+\bibitem[Nazemi et~al.(2025)Nazemi, Jafari, and Matta]{activeinferenceenergy}
+Seyyed~Daniai Nazemi, Mohsen~A. Jafari, and Andrea Matta.
+\newblock Active inference for energy control and planning in smart buildings
+  and communities.
+\newblock In \emph{2025 IEEE 21st International Conference on Automation
+  Science and Engineering (CASE)}, pages 2369--2375. IEEE, 2025.
+\newblock \doi{10.1109/CASE58245.2025.11163878}.
+
+\bibitem[Nosek et~al.(2018)Nosek, Ebersole, DeHaven, and
+  Mellor]{nosek2018preregistration}
+Brian~A. Nosek, Charles~R. Ebersole, Alexander~C. DeHaven, and David~T. Mellor.
+\newblock The preregistration revolution.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0
+  (11):\penalty0 2600--2606, 2018.
+\newblock \doi{10.1073/pnas.1708274114}.
+
+\bibitem[Smith et~al.(2016)Smith, Katz, Niemeyer, and {FORCE11 Software
+  Citation Working Group}]{smith2016software}
+Arfon~M. Smith, Daniel~S. Katz, Kyle~E. Niemeyer, and {FORCE11 Software
+  Citation Working Group}.
+\newblock Software citation principles.
+\newblock \emph{PeerJ Computer Science}, 2:\penalty0 e86, 2016.
+\newblock \doi{10.7717/peerj-cs.86}.
+
+\bibitem[Wilkinson et~al.(2016)Wilkinson, Dumontier, Aalbersberg, Appleton,
+  et~al.]{wilkinson2016fair}
+Mark~D. Wilkinson, Michel Dumontier, IJsbrand~Jan Aalbersberg, Gabrielle
+  Appleton, et~al.
+\newblock The {FAIR} guiding principles for scientific data management and
+  stewardship.
+\newblock \emph{Scientific Data}, 3:\penalty0 160018, 2016.
+\newblock \doi{10.1038/sdata.2016.18}.
+
+\end{thebibliography}
