@@ -1,0 +1,41 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "design.png",
+      "caption": "Design at a glance: pinned CityLearn two-building data and four weather-year blocks; a shared forecast error-by-delay grid; local, rule and MPC policies with identical feasible bounds; and the energy-balance, comfort and year-split gates.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Design at a glance: pinned CityLearn two-building data and four weather-year blocks; a shared forecast error-by-delay grid; local, rule and MPC policies with identical feasible bounds; and the energy-balance, comfort and year-split gates."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "results.png",
+      "caption": "Primary held-out-year comparison of local, rule and model-predictive control on mean annual peak demand and energy cost; bars are read from the committed evidence summary.",
+      "label": "fig:results",
+      "metadata": {
+        "alt_text": "Primary held-out-year comparison of local, rule and model-predictive control on mean annual peak demand and energy cost; bars are read from the committed evidence summary."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "stress.png",
+      "caption": "Forecast-error and message-delay grid showing MPC minus local mean annual peak demand; orange points mark settings where MPC exceeds local in all three held-out years.",
+      "label": "fig:stress",
+      "metadata": {
+        "alt_text": "Forecast-error and message-delay grid showing MPC minus local mean annual peak demand; orange points mark settings where MPC exceeds local in all three held-out years."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "checks.png",
+      "caption": "Gate verification and primary-scenario paired peaks by held-out year for local and MPC policies; all 108 runs close energy balance with zero comfort violations and zero clipped actions.",
+      "label": "fig:checks",
+      "metadata": {
+        "alt_text": "Gate verification and primary-scenario paired peaks by held-out year for local and MPC policies; all 108 runs close energy balance with zero comfort violations and zero clipped actions."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}
