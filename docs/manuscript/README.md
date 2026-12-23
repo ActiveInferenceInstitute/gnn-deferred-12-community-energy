@@ -5,7 +5,7 @@
 **Community energy and flexible demand: when do cooperating buildings create a new peak?**
 
 Daniel Ari Friedman · Active Inference Institute · ORCID 0000-0001-6232-9096 ·
-daniel@activeinference.institute · Preprint DOI [10.5281/zenodo.25579647](https://doi.org/10.5281/zenodo.25579647).
+daniel@activeinference.institute · Preprint DOI [10.5281/zenodo.25580517](https://doi.org/10.5281/zenodo.25580517).
 
 [Abstract](00_abstract.md) · [Introduction](01_introduction.md) · [Methods](02_methods.md) ·
 [Results](03_results.md) · [Discussion](04_discussion.md) ·
