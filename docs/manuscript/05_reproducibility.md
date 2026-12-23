@@ -57,4 +57,4 @@ pilot state before publication preparation; the current repository receipt is re
 the same committed evidence and code during the manuscript build. All findings remain bounded by
 the synthetic two-building scenario, fixed tariff, discrete battery model, cooling-service
 comfort definition and deterministic held-out weather blocks described in
-[the review and promotion-gate disposition](../review.md).
+the review and promotion-gate disposition in `docs/review.md`.
