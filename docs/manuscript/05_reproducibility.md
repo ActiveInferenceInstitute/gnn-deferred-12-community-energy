@@ -39,7 +39,7 @@ The local pilot receipt is `verification.json` (schema `gnn-deferred-study-verif
 its original test log, study log, replay log and test index under `verification/`. The paper
 receipt is `paper/receipt.json`; it records page count, figure count, offline HTML digest, PDF
 digest, source revision, release status and evidence manifest digest. The tracked manuscript
-artifacts are `paper/gnn-deferred-12-community-energy.pdf` and `.html`.
+artifacts are `paper/gnn-domain-community-energy.pdf` and `.html`.
 
 ## Claims, data attribution and boundaries
 

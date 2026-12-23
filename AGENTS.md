@@ -1,4 +1,4 @@
-# gnn-deferred-12-community-energy
+# gnn-domain-community-energy
 
 Use `main` for integration. Keep the pinned CityLearn data, committed evidence and local pilot
 receipt intact. Open a focused branch for changes, run `sh run.sh check` on Python 3.14 and 3.15,
