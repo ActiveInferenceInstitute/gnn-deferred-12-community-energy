@@ -66,7 +66,7 @@ tests and deterministic evidence replay. All controllers have identical
 battery and cooling-service feasible bounds; local action is independent of
 shared forecast by design.
 
-**Remains deferred:** district-scale claims, independent physical building
+**Remains out of scope:** district-scale claims, independent physical building
 validation, real smart-meter/weather datasets, realistic indoor thermal
 dynamics, other tariffs/battery models, and Study 30 coupled replay. Study 30
 still requires its own co-simulation gate; this pilot only supplies a local
@@ -81,5 +81,5 @@ Study 12 component candidate.
   are exploratory choices, not fitted from empirical cost data.
 - Forecast delay is a persistence proxy for message staleness, not a network
   protocol simulation.
-- No remote, public, merged or archival action; `outputs/Program/Deferred.json`
+- No remote, public, merged or archival action; `outputs/Program/Research.json`
   and all earlier receipts are unchanged.

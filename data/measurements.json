@@ -6546,7 +6546,7 @@
         }
       ],
       "schema": "community-energy-pilot-protocol/v1",
-      "study": "Deferred Study 12: Community energy and flexible demand",
+      "study": "GNN Research Study 12: Community energy and flexible demand",
       "tariff_schedule_eur_per_kwh": [
         0.1,
         0.1,
@@ -9514,10 +9514,10 @@
   "evidence_files_sha256": {
     "analysis.json": "982ec49a50e0e918675232b40beae499d921941c4c3520ad73782a6f44ac2b6d",
     "energy-balance-checks.json": "8800a6f6e64d5a060bb024a051e9f98e8a4561fc8bcdd98179016605916a579d",
-    "protocol.json": "cbaf68fa884d63882009b1aba4870c332a1e158e64d1f7c632a129b5dc1e4098",
+    "protocol.json": "6defe288333c9940146018f83df94c7a1575ecfd6063f854773ab562772717c8",
     "world-results.json": "f8f056bf263b514252b5ba0592d3108f9dd3dde9230de9c62c97281bfecf2b05"
   },
-  "evidence_manifest_sha256": "41b1a8a34efe304de7264ed583ac59d123c462efbe6c55ddb2d859a7e16cc3e9",
+  "evidence_manifest_sha256": "0f91f4101674310b788861550f0eac55f99477fb1cfe592b9311121fc205e47e",
   "study": "12",
   "title": "Community energy and flexible demand"
 }

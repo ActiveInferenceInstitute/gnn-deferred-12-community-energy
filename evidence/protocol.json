@@ -151,7 +151,7 @@
     }
   ],
   "schema": "community-energy-pilot-protocol/v1",
-  "study": "Deferred Study 12: Community energy and flexible demand",
+  "study": "GNN Research Study 12: Community energy and flexible demand",
   "tariff_schedule_eur_per_kwh": [
     0.1,
     0.1,

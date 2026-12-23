@@ -308,7 +308,7 @@ def collect_protocol(scenario: ScenarioData) -> dict[str, Any]:
     }
     return {
         "schema": "community-energy-pilot-protocol/v1",
-        "study": "Deferred Study 12: Community energy and flexible demand",
+        "study": "GNN Research Study 12: Community energy and flexible demand",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory stress test only. No remote writes, publication, merge or deposit. Synthetic missingness not claimed as empirical district result.",
         "data": {
@@ -544,7 +544,7 @@ def write_report(path: Path, protocol: dict[str, Any], analysis: dict[str, Any])
     lines = [
         "# Community energy and flexible demand pilot",
         "",
-        "Local exploratory stress test for Deferred Study 12 using pinned CityLearn 2021 weather/load/PV/battery data.",
+        "Local exploratory stress test for GNN Research Study 12 using pinned CityLearn 2021 weather/load/PV/battery data.",
         "No remote write or public release occurred.",
         "",
         f"Data: `{protocol['data']['dataset']}` tag `{protocol['data']['tag']}` at commit `{protocol['data']['commit']}`; "

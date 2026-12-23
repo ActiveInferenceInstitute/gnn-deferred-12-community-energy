@@ -1,6 +1,6 @@
 # Community energy and flexible demand pilot
 
-Local exploratory stress test for Deferred Study 12 using pinned CityLearn 2021 weather/load/PV/battery data.
+Local exploratory stress test for GNN Research Study 12 using pinned CityLearn 2021 weather/load/PV/battery data.
 No remote write or public release occurred.
 
 Data: `citylearn_challenge_2021` tag `v3.8.4` at commit `46af9a2979ce4b5216cd19f71d290eb07456c6ef`; two buildings, four 8,760-hour chronological weather-year blocks (Year 0 development; Years 1, 2, 3 held out).
