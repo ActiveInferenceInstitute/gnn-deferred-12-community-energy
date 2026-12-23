@@ -1,0 +1,199 @@
+{
+  "controller_constants": {
+    "comfort_weight_eur_per_kwh_thermal": 1.5,
+    "curtail_levels": [
+      0.0,
+      0.025,
+      0.05
+    ],
+    "feeder_limit_kw": 120.0,
+    "horizon_hours": 24,
+    "max_cooling_curtail_per_hour": 0.05,
+    "peak_penalty_eur_per_kw_hour": 6.0,
+    "terminal_value_eur_per_kwh": 0.0
+  },
+  "data": {
+    "commit": "46af9a2979ce4b5216cd19f71d290eb07456c6ef",
+    "dataset": "citylearn_challenge_2021",
+    "files": {
+      "Building_1.csv": "ca20a1b109f47dbd0f583d5bff19dc0b7f1ba10558b4e6f7321be62b1e6a7a54",
+      "Building_2.csv": "9a9a8ca45f393191c0c7598dc61b5141f5a90caa4a2a0c740fe53aef10120722",
+      "LICENSE": "cf8ca9083bab22bae2f2fa07e64827c0fbb71f0ebb73a21420455c0b11ef4ed4",
+      "schema.json": "aea895bc4e7236eebac25a382e98d609741339eabcab0b96d0893b988c402362",
+      "weather.csv": "916902d635a21a40a2a252e8dcd7f4b377eb1c36fefdaaa88830f38b2d858811"
+    },
+    "manifest": "data/source.json",
+    "manifest_sha256": "fd9d51ae7575d0c3f575891072e7e81cd6551bb817f23ca9687d3f1d0ae86d42",
+    "repository": "https://github.com/citylearn-project/CityLearn",
+    "tag": "v3.8.4",
+    "year_blocks": [
+      {
+        "development": true,
+        "held_out": false,
+        "hours": 8760,
+        "sha256_normalized_year_block": "243722b9ca354ecc0162ed02c04eeed1e8cae756fceb0628d60e542ab7095640",
+        "year_index": 0
+      },
+      {
+        "development": false,
+        "held_out": true,
+        "hours": 8760,
+        "sha256_normalized_year_block": "089707f028c82091bee115a870a9e1c5ef09e82958f3b490a5336841bc6bbac1",
+        "year_index": 1
+      },
+      {
+        "development": false,
+        "held_out": true,
+        "hours": 8760,
+        "sha256_normalized_year_block": "6c258d433dc6281a969fba53942bd86aac157de1bccf4ae8d34db26ee3498b0f",
+        "year_index": 2
+      },
+      {
+        "development": false,
+        "held_out": true,
+        "hours": 8760,
+        "sha256_normalized_year_block": "ea62be7632b775459bfeb71a747a976d6c801d2318c10474ea08ad1b7b5b6097",
+        "year_index": 3
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "energy_model": {
+    "base_electric": "non_shiftable_load + dhw_demand/dhw_efficiency + heating_demand/heating_COP",
+    "battery": "grid-aligned five levels per building; charge bus -> stored * eta; discharge stored / eta -> bus; eta=sqrt(0.9)",
+    "cooling_comfort": "at least 95% of baseline cooling thermal demand served in every hour; discomfort_fraction is annual unserved thermal share",
+    "cooling_electric": "cooling_demand / CityLearn Carnot cooling COP (efficiency*(target+273.15)/(outdoor-target), capped [0,20])",
+    "evaluator": "runner/evaluator alone reads full demand and weather; policies receive only current local state / common forecast",
+    "pv": "nominal_power * solar_generation_W_per_kW / 1000"
+  },
+  "forecast_model": {
+    "delay": "delay 0 uses target-hour forecast; delay d>0 holds a stale anchor value from t-d (persistence) across the horizon",
+    "error_scale": "0 = perfect forecast; 1 = raw CityLearn prediction error; 2 = amplified",
+    "relative_error": "clip((temp_pred_1 - temp_true)/10, -0.5, 0.5)",
+    "shared": "all coordinating controllers receive the same forecast object for the same scenario/time",
+    "source": "CityLearn outdoor_dry_bulb_temperature_predicted_1 minus outdoor_dry_bulb_temperature"
+  },
+  "limitations": [
+    "One CityLearn 2021 two-building scenario; district generalization untested.",
+    "Cooling-service comfort replaces indoor thermal temperature dynamics; not a physical temperature claim.",
+    "Battery discrete grid and fixed tariff are pilot modeling choices.",
+    "No learned policy training; three held-out years are deterministic weather blocks, not population samples."
+  ],
+  "policies": {
+    "local": "each building uses own current net load/PV/SoC and current tariff only",
+    "mpc": "central 24-hour joint battery dynamic program on common forecast, followed by hourly bounded cooling-service curtailment enumeration",
+    "rule": "per-building threshold battery response to current tariff and common horizon forecast (feeder-limit peak signal)"
+  },
+  "release_boundary": "Local exploratory stress test only. No remote writes, publication, merge or deposit. Synthetic missingness not claimed as empirical district result.",
+  "scenarios": [
+    {
+      "delay_hours": 0,
+      "error_scale": 0.0,
+      "label": "error0.0-delay00",
+      "primary": false,
+      "role": "stress"
+    },
+    {
+      "delay_hours": 6,
+      "error_scale": 0.0,
+      "label": "error0.0-delay06",
+      "primary": false,
+      "role": "stress"
+    },
+    {
+      "delay_hours": 12,
+      "error_scale": 0.0,
+      "label": "error0.0-delay12",
+      "primary": false,
+      "role": "stress"
+    },
+    {
+      "delay_hours": 0,
+      "error_scale": 1.0,
+      "label": "error1.0-delay00",
+      "primary": true,
+      "role": "primary"
+    },
+    {
+      "delay_hours": 6,
+      "error_scale": 1.0,
+      "label": "error1.0-delay06",
+      "primary": false,
+      "role": "stress"
+    },
+    {
+      "delay_hours": 12,
+      "error_scale": 1.0,
+      "label": "error1.0-delay12",
+      "primary": false,
+      "role": "stress"
+    },
+    {
+      "delay_hours": 0,
+      "error_scale": 2.0,
+      "label": "error2.0-delay00",
+      "primary": false,
+      "role": "stress"
+    },
+    {
+      "delay_hours": 6,
+      "error_scale": 2.0,
+      "label": "error2.0-delay06",
+      "primary": false,
+      "role": "stress"
+    },
+    {
+      "delay_hours": 12,
+      "error_scale": 2.0,
+      "label": "error2.0-delay12",
+      "primary": false,
+      "role": "stress"
+    }
+  ],
+  "schema": "community-energy-pilot-protocol/v1",
+  "study": "Deferred Study 12: Community energy and flexible demand",
+  "tariff_schedule_eur_per_kwh": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.1,
+    0.1
+  ],
+  "units": {
+    "energy": "kWh",
+    "money": "EUR",
+    "power": "kW",
+    "thermal": "kWh thermal",
+    "time": "one hour per step (kWh = average kW over one hour)"
+  },
+  "year_split": {
+    "development_years": [
+      0
+    ],
+    "held_out_evaluation_years": [
+      1,
+      2,
+      3
+    ],
+    "note": "Distinct chronological 8,760-hour blocks from the pinned CityLearn challenge_2021 files; Year 0 is development, Years 1-3 are held out."
+  }
+}

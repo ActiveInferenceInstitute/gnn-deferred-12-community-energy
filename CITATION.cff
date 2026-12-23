@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Community energy and flexible demand: when do cooperating buildings create a new peak?"
+message: "Preprint manuscript; unreleased, no DOI assigned."
+type: preprint
+authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    affiliation: Active Inference Institute
+    orcid: https://orcid.org/0000-0001-6232-9096
+version: "2026.12.23"
+license: Apache-2.0
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-deferred-12-community-energy
+abstract: >-
+  A deterministic paired-building stress test on pinned CityLearn data comparing local, rule-based and
+  model-predictive control under shared forecast error and message delay.
+keywords:
+  - community energy
+  - demand response
+  - model predictive control
+  - active inference
+  - reproducibility

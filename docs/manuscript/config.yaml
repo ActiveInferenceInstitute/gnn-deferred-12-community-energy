@@ -1,0 +1,33 @@
+paper:
+  title: "Community energy and flexible demand: when do cooperating buildings create a new peak?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Two CityLearn buildings share a 120 kW feeder, storage and a common forecast. In the primary held-out weather years, MPC lowers mean annual peak from 193.6 kW (local) and 227.4 kW (rule) to 180.9 kW, and energy cost from 79,116 to 76,878 EUR. In a stress setting with 1.0x forecast error and 6 h delay, MPC peak is 14.0 kW above local, matching the release-boundary question of whether coordination can create a new peak. All 108 runs close energy balance with zero comfort violations and zero clipped actions. Pinned CityLearn v3.8.4 synthetic two-building scenario; no district or deployment claim."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false

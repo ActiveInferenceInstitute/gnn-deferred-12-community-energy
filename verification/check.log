@@ -1,0 +1,33 @@
+test_battery_clamping_and_round_trip_loss (test_accounting.EnergyAccountingTests.test_battery_clamping_and_round_trip_loss) ... ok
+test_battery_transitions_are_feasible (test_accounting.EnergyAccountingTests.test_battery_transitions_are_feasible) ... ok
+test_charge_from_pv_surplus_then_grid (test_accounting.EnergyAccountingTests.test_charge_from_pv_surplus_then_grid) ... ok
+test_curtailment_hard_bound (test_accounting.EnergyAccountingTests.test_curtailment_hard_bound) ... ok
+test_curtailment_reduces_served_cooling_and_keeps_balance (test_accounting.EnergyAccountingTests.test_curtailment_reduces_served_cooling_and_keeps_balance) ... ok
+test_discharge_offsets_residual_and_can_spill (test_accounting.EnergyAccountingTests.test_discharge_offsets_residual_and_can_spill) ... ok
+test_forecast_perfect_and_error_and_delay (test_accounting.EnergyAccountingTests.test_forecast_perfect_and_error_and_delay) ... ok
+test_idle_uses_pv_then_grid (test_accounting.EnergyAccountingTests.test_idle_uses_pv_then_grid) ... ok
+test_derived_series_nonnegative_and_finite (test_data.CityLearnDataTests.test_derived_series_nonnegative_and_finite) ... ok
+test_four_disjoint_year_blocks (test_data.CityLearnDataTests.test_four_disjoint_year_blocks) ... ok
+test_manifest_pins_citylearn_v384_and_raw_files (test_data.CityLearnDataTests.test_manifest_pins_citylearn_v384_and_raw_files) ... ok
+test_manifest_tamper_is_rejected (test_data.CityLearnDataTests.test_manifest_tamper_is_rejected) ... ok
+test_protocol_year_blocks_distinct_and_split (test_data.CityLearnDataTests.test_protocol_year_blocks_distinct_and_split) ... ok
+test_two_building_specs_match_citylearn_schema (test_data.CityLearnDataTests.test_two_building_specs_match_citylearn_schema) ... ok
+test_forecast_object_has_only_horizon_fields (test_policy.PolicyBoundaryTests.test_forecast_object_has_only_horizon_fields) ... ok
+test_local_action_uses_own_state_only (test_policy.PolicyBoundaryTests.test_local_action_uses_own_state_only) ... ok
+test_local_threshold_behaviour (test_policy.PolicyBoundaryTests.test_local_threshold_behaviour) ... ok
+test_mpc_plan_at_end_of_year_horizon (test_policy.PolicyBoundaryTests.test_mpc_plan_at_end_of_year_horizon) ... ok
+test_mpc_plan_is_deterministic_and_feasible (test_policy.PolicyBoundaryTests.test_mpc_plan_is_deterministic_and_feasible) ... ok
+test_policy_functions_take_only_public_inputs (test_policy.PolicyBoundaryTests.test_policy_functions_take_only_public_inputs) ... ok
+test_rule_uses_forecast_but_not_future_arrays (test_policy.PolicyBoundaryTests.test_rule_uses_forecast_but_not_future_arrays) ... ok
+test_experiment_and_summary_shape (test_study.Study12PilotTests.test_experiment_and_summary_shape) ... ok
+test_primary_mpc_shaves_peak_with_small_discomfort (test_study.Study12PilotTests.test_primary_mpc_shaves_peak_with_small_discomfort) ... ok
+test_primary_year_simulation_is_deterministic (test_study.Study12PilotTests.test_primary_year_simulation_is_deterministic) ... ok
+test_protocol_grid_and_year_split (test_study.Study12PilotTests.test_protocol_grid_and_year_split) ... ok
+test_sample_traces_cover_three_policies (test_study.Study12PilotTests.test_sample_traces_cover_three_policies) ... ok
+test_stress_scenarios_can_reverse_peak_ranking (test_study.Study12PilotTests.test_stress_scenarios_can_reverse_peak_ranking) ... ok
+test_trace_day_contains_24_balanced_hours (test_study.Study12PilotTests.test_trace_day_contains_24_balanced_hours) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 27.556s
+
+OK

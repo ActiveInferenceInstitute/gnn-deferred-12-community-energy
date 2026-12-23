@@ -1,0 +1,42 @@
+{
+  "schema": "citylearn-scenario-manifest/v1",
+  "retrieved_utc": "2026-12-22T23:48:41+00:00",
+  "repository": "https://github.com/citylearn-project/CityLearn",
+  "tag": "v3.8.4",
+  "commit": "46af9a2979ce4b5216cd19f71d290eb07456c6ef",
+  "dataset": "citylearn_challenge_2021",
+  "license": "MIT (LICENSE file pinned)",
+  "files": [
+    {
+      "file": "weather.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/v3.8.4/data/datasets/citylearn_challenge_2021/weather.csv",
+      "sha256": "916902d635a21a40a2a252e8dcd7f4b377eb1c36fefdaaa88830f38b2d858811",
+      "bytes": 3172743
+    },
+    {
+      "file": "Building_1.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/v3.8.4/data/datasets/citylearn_challenge_2021/Building_1.csv",
+      "sha256": "ca20a1b109f47dbd0f583d5bff19dc0b7f1ba10558b4e6f7321be62b1e6a7a54",
+      "bytes": 1767923
+    },
+    {
+      "file": "Building_2.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/v3.8.4/data/datasets/citylearn_challenge_2021/Building_2.csv",
+      "sha256": "9a9a8ca45f393191c0c7598dc61b5141f5a90caa4a2a0c740fe53aef10120722",
+      "bytes": 1708327
+    },
+    {
+      "file": "schema.json",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/v3.8.4/data/datasets/citylearn_challenge_2021/schema.json",
+      "sha256": "aea895bc4e7236eebac25a382e98d609741339eabcab0b96d0893b988c402362",
+      "bytes": 26013
+    },
+    {
+      "file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/v3.8.4/LICENSE",
+      "sha256": "cf8ca9083bab22bae2f2fa07e64827c0fbb71f0ebb73a21420455c0b11ef4ed4",
+      "bytes": 1120
+    }
+  ],
+  "note": "Raw CityLearn files pinned from tag v3.8.4. The 2021 challenge files contain four chronological 8,760-hour year blocks; Building_1 and Building_2 form the two-building community in this local stress test."
+}
